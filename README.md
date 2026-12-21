@@ -1,0 +1,20 @@
+# Build With AI: code from the videos
+
+Free code for the YouTube channel Build With AI. Every folder is one video, and every file runs on its own.
+
+| Folder | Video | Course |
+| --- | --- | --- |
+| [01-rag-chat-with-pdf](01-rag-chat-with-pdf) | [RAG Tutorial: Chat With Your PDFs in Python](https://youtu.be/JJf1y1jjTdw) | RAG From Scratch, lesson 1 |
+| [02-ai-agent-from-scratch](02-ai-agent-from-scratch) | Build an AI Agent From Scratch in Python | AI Agents From Scratch, lesson 1 |
+
+You need Python 3.10 or newer and an API key from the Claude Console. Keep the key in an environment variable, never in the code.
+
+## Run any lesson
+
+```bash
+cd 01-rag-chat-with-pdf        # or any lesson folder
+pip install -r requirements.txt
+export ANTHROPIC_API_KEY=your-key-here
+```
+
+Then follow that folder's README. New lessons are added as new numbered folders.
