@@ -6,15 +6,17 @@ Free code for the YouTube channel Build With AI. Every folder is one video, and 
 | --- | --- | --- |
 | [01-rag-chat-with-pdf](01-rag-chat-with-pdf) | [RAG Tutorial: Chat With Your PDFs in Python](https://youtu.be/JJf1y1jjTdw) | RAG From Scratch, lesson 1 |
 | [02-ai-agent-from-scratch](02-ai-agent-from-scratch) | Build an AI Agent From Scratch in Python | AI Agents From Scratch, lesson 1 |
+| [03-local-rag-ollama](03-local-rag-ollama) | RAG in Python With Ollama (coming soon) | RAG From Scratch, lesson 2 |
+| [04-local-ai-agent-ollama](04-local-ai-agent-ollama) | Build a Local AI Agent in Python With Ollama (coming soon) | AI Agents From Scratch, lesson 2 |
 
-You need Python 3.10 or newer and an API key from the Claude Console. Keep the key in an environment variable, never in the code.
+You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03 and 04 run on your own computer with [Ollama](https://ollama.com) and need no key.
 
 ## Run any lesson
 
 ```bash
 cd 01-rag-chat-with-pdf        # or any lesson folder
 pip install -r requirements.txt
-export ANTHROPIC_API_KEY=your-key-here
+export ANTHROPIC_API_KEY=your-key-here   # folders 01 and 02 only
 ```
 
 Then follow that folder's README. New lessons are added as new numbered folders.

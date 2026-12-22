@@ -1,0 +1,4 @@
+December groceries (all in rupees)
+Week 1: 1250
+Week 2: 980
+Week 3: 1410

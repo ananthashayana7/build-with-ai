@@ -1,0 +1,3 @@
+Video ideas
+- Local chatbot that works offline
+- Private voice assistant
