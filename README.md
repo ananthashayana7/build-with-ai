@@ -15,8 +15,9 @@ Free code for the YouTube channel Build With AI. Every folder is one video, and 
 | [09-agent-approval](09-agent-approval) | Make Your AI Agent Ask Before It Acts (coming soon) | AI Agents From Scratch, lesson 6 |
 | [10-agent-evals](10-agent-evals) | How Good Is Your AI Agent? Test It With Evals (coming soon) | AI Agents From Scratch, lesson 7 |
 | [11-complete-order-agent](11-complete-order-agent) | Build a Complete AI Agent in Python (coming soon) | AI Agents From Scratch, lesson 8 |
+| [12-rag-chunking](12-rag-chunking) | Your RAG Is Cutting Answers in Half (coming soon) | RAG From Scratch, lesson 3 |
 
-You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03 to 11 run on your own computer with [Ollama](https://ollama.com) and need no key. Lessons 3 to 8 of AI Agents From Scratch follow Ravi, a junior developer, and each folder has a test file that runs without Ollama.
+You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03 to 12 run on your own computer with [Ollama](https://ollama.com) and need no key. Lessons 3 to 8 of AI Agents From Scratch and lessons 3 on of RAG From Scratch follow Ravi, a junior developer, and each folder has a test file that runs without Ollama.
 
 ## Run any lesson
 
