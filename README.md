@@ -8,8 +8,9 @@ Free code for the YouTube channel Build With AI. Every folder is one video, and 
 | [02-ai-agent-from-scratch](02-ai-agent-from-scratch) | Build an AI Agent From Scratch in Python | AI Agents From Scratch, lesson 1 |
 | [03-local-rag-ollama](03-local-rag-ollama) | RAG in Python With Ollama (coming soon) | RAG From Scratch, lesson 2 |
 | [04-local-ai-agent-ollama](04-local-ai-agent-ollama) | Build a Local AI Agent in Python With Ollama (coming soon) | AI Agents From Scratch, lesson 2 |
+| [05-ollama-chatbot](05-ollama-chatbot) | Build an Ollama Chatbot in Python (coming soon) | Special |
 
-You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03 and 04 run on your own computer with [Ollama](https://ollama.com) and need no key.
+You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03, 04 and 05 run on your own computer with [Ollama](https://ollama.com) and need no key.
 
 ## Run any lesson
 
