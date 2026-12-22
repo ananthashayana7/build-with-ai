@@ -9,8 +9,12 @@ Free code for the YouTube channel Build With AI. Every folder is one video, and 
 | [03-local-rag-ollama](03-local-rag-ollama) | RAG in Python With Ollama (coming soon) | RAG From Scratch, lesson 2 |
 | [04-local-ai-agent-ollama](04-local-ai-agent-ollama) | Build a Local AI Agent in Python With Ollama (coming soon) | AI Agents From Scratch, lesson 2 |
 | [05-ollama-chatbot](05-ollama-chatbot) | Build an Ollama Chatbot in Python (coming soon) | Special |
+| [06-agent-stuck-in-a-loop](06-agent-stuck-in-a-loop) | Why AI Agents Get Stuck in Loops (and 3 Guards That Fix It) (coming soon) | AI Agents From Scratch, lesson 3 |
+| [07-agent-memory](07-agent-memory) | Give Your AI Agent a Memory That Lasts (coming soon) | AI Agents From Scratch, lesson 4 |
+| [08-agent-mcp](08-agent-mcp) | Connect Any Tool to Your AI Agent With MCP (coming soon) | AI Agents From Scratch, lesson 5 |
+| [09-agent-approval](09-agent-approval) | Make Your AI Agent Ask Before It Acts (coming soon) | AI Agents From Scratch, lesson 6 |
 
-You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03, 04 and 05 run on your own computer with [Ollama](https://ollama.com) and need no key.
+You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03 to 09 run on your own computer with [Ollama](https://ollama.com) and need no key. Lessons 3 to 6 of AI Agents From Scratch follow Ravi, a junior developer, and each folder has a test file that runs without Ollama.
 
 ## Run any lesson
 
