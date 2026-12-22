@@ -13,8 +13,9 @@ Free code for the YouTube channel Build With AI. Every folder is one video, and 
 | [07-agent-memory](07-agent-memory) | Give Your AI Agent a Memory That Lasts (coming soon) | AI Agents From Scratch, lesson 4 |
 | [08-agent-mcp](08-agent-mcp) | Connect Any Tool to Your AI Agent With MCP (coming soon) | AI Agents From Scratch, lesson 5 |
 | [09-agent-approval](09-agent-approval) | Make Your AI Agent Ask Before It Acts (coming soon) | AI Agents From Scratch, lesson 6 |
+| [10-agent-evals](10-agent-evals) | How Good Is Your AI Agent? Test It With Evals (coming soon) | AI Agents From Scratch, lesson 7 |
 
-You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03 to 09 run on your own computer with [Ollama](https://ollama.com) and need no key. Lessons 3 to 6 of AI Agents From Scratch follow Ravi, a junior developer, and each folder has a test file that runs without Ollama.
+You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03 to 10 run on your own computer with [Ollama](https://ollama.com) and need no key. Lessons 3 to 7 of AI Agents From Scratch follow Ravi, a junior developer, and each folder has a test file that runs without Ollama.
 
 ## Run any lesson
 
