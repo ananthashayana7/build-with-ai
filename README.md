@@ -18,12 +18,12 @@ Free, runnable code for the YouTube channel Build With AI: AI agents, RAG, memor
 | [10-agent-evals](10-agent-evals) | [How Good Is Your AI Agent? Test It With Evals](https://youtu.be/odqerO62X48) | AI Agents From Scratch, lesson 7 |
 | [11-complete-order-agent](11-complete-order-agent) | [Build a Complete AI Agent in Python](https://youtu.be/RHjHjzWzXFQ) | AI Agents From Scratch, lesson 8 |
 | [12-rag-chunking](12-rag-chunking) | [Your RAG Is Cutting Answers in Half](https://youtu.be/IxvPwftROvs) | RAG From Scratch, lesson 3 |
-| Code not added yet | [Hybrid Search for RAG in Python: BM25 + Embeddings](https://youtu.be/29pK2NimDPM) | RAG From Scratch, lesson 4 |
-| Code not added yet | [Reranking in RAG With Python](https://youtu.be/-sS2r_IdBkw) | RAG From Scratch, lesson 5 |
-| Code not added yet | [Stop RAG Hallucinations in Python: 3 Guards](https://youtu.be/tqtvDgMG14A) | RAG From Scratch, lesson 6 |
-| Code not added yet | [My RAG Bot Still Said 30 Days: Keep Your Index Fresh](https://youtu.be/FRHjCg-RXac) | RAG From Scratch, lesson 7 |
+| [13-rag-hybrid-search](13-rag-hybrid-search) | [Hybrid Search for RAG in Python: BM25 + Embeddings](https://youtu.be/29pK2NimDPM) | RAG From Scratch, lesson 4 |
+| [14-rag-reranking](14-rag-reranking) | [Reranking in RAG With Python](https://youtu.be/-sS2r_IdBkw) | RAG From Scratch, lesson 5 |
+| [15-rag-grounded-answers](15-rag-grounded-answers) | [Stop RAG Hallucinations in Python: 3 Guards](https://youtu.be/tqtvDgMG14A) | RAG From Scratch, lesson 6 |
+| [16-rag-fresh-index](16-rag-fresh-index) | [My RAG Bot Still Said 30 Days: Keep Your Index Fresh](https://youtu.be/FRHjCg-RXac) | RAG From Scratch, lesson 7 |
 
-You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03 to 12 run on your own computer with [Ollama](https://ollama.com) and need no key. Lessons 3 to 8 of AI Agents From Scratch and lessons 3 on of RAG From Scratch follow Ravi, a junior developer, and each folder has a test file that runs without Ollama.
+You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03 to 16 run on your own computer with [Ollama](https://ollama.com) and need no key. Lessons 3 to 8 of AI Agents From Scratch and lessons 3 on of RAG From Scratch follow Ravi, a junior developer, and each folder has a test file that runs without Ollama.
 
 ## Run any lesson
 
