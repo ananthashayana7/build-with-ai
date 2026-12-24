@@ -22,8 +22,9 @@ Free, runnable code for the YouTube channel Build With AI: AI agents, RAG, memor
 | [14-rag-reranking](14-rag-reranking) | [Reranking in RAG With Python](https://youtu.be/-sS2r_IdBkw) | RAG From Scratch, lesson 5 |
 | [15-rag-grounded-answers](15-rag-grounded-answers) | [Stop RAG Hallucinations in Python: 3 Guards](https://youtu.be/tqtvDgMG14A) | RAG From Scratch, lesson 6 |
 | [16-rag-fresh-index](16-rag-fresh-index) | [My RAG Bot Still Said 30 Days: Keep Your Index Fresh](https://youtu.be/FRHjCg-RXac) | RAG From Scratch, lesson 7 |
+| [19-rag-project-flask-docs](19-rag-project-flask-docs) | [Build a RAG App That Doesn't Lie: Chat With the Flask Docs (Full Project)](https://youtu.be/S2CfmaxMtOU) | RAG From Scratch, full project |
 
-You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03 to 16 run on your own computer with [Ollama](https://ollama.com) and need no key. Lessons 3 to 8 of AI Agents From Scratch and lessons 3 on of RAG From Scratch follow Ravi, a junior developer, and each folder has a test file that runs without Ollama.
+You need Python 3.10 or newer. Folders 01 and 02 also need an API key from the Claude Console: keep it in an environment variable, never in the code. Folders 03 to 19 run on your own computer with [Ollama](https://ollama.com) and need no key; folder 19 uses Flask's real docs and WordLlama embeddings on CPU. Lessons 3 to 8 of AI Agents From Scratch and lessons 3 on of RAG From Scratch follow Ravi, a junior developer, and each folder has a test file that runs without Ollama.
 
 ## Run any lesson
 
