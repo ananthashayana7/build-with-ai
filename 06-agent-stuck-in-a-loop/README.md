@@ -1,5 +1,7 @@
 # Lesson 3: Why AI agents get stuck in loops (and 3 guards that fix it)
 
+**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+
 Part of the free course **AI Agents From Scratch in Python** on the Build With AI channel.
 
 Ravi's order-tracking agent called the same tool with the same wrong order number 47 times. This folder has his buggy agent and the fixed one.

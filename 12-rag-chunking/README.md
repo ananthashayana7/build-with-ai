@@ -1,5 +1,7 @@
 # RAG lesson 3: Chunking done right
 
+**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+
 Part of the free course **RAG From Scratch in Python** on the Build With AI channel.
 
 Ravi's help bot told a customer she could return headphones after 30 days. The handbook says 7 days for electronics, but lesson 2's chunking had cut that sentence in half. This lesson makes chunks follow the document.

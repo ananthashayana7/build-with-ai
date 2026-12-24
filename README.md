@@ -1,6 +1,8 @@
-# Build With AI: code from the videos
+# Learn AI agents and RAG from scratch in Python
 
-Free code for the YouTube channel Build With AI. Every folder is one video, and every file runs on its own.
+**[Watch the free lessons and subscribe on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q?sub_confirmation=1)**
+
+Free, runnable code for the YouTube channel Build With AI: AI agents, RAG, memory, MCP, evals and local models with Ollama, with no LangChain. Every folder is one video, and every file runs on its own.
 
 | Folder | Video | Course |
 | --- | --- | --- |

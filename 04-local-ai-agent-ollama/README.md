@@ -1,5 +1,7 @@
 # A local AI agent in Python with Ollama
 
+**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+
 An agent that reads your notes and does the sums, on your own computer. No API key and no framework.
 
 Lesson 2 of the free course AI Agents From Scratch in Python.

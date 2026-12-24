@@ -1,5 +1,7 @@
 # Lesson 6: Make your AI agent ask before it acts (human in the loop)
 
+**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+
 Part of the free course **AI Agents From Scratch in Python** on the Build With AI channel.
 
 Ravi's agent got a refund tool, and a customer asked for 50,000 rupees on a 1,200 rupee order. The agent called the tool, and nothing stopped it. This lesson adds a person to the loop.

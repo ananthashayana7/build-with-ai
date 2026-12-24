@@ -1,5 +1,7 @@
 # Lesson 5: Use another team's tools with MCP
 
+**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+
 Part of the free course **AI Agents From Scratch in Python** on the Build With AI channel.
 
 Ravi's order agent needed live package tracking, and only the shipping team had it. Copying their code into his agent broke as soon as they changed it. With MCP (the Model Context Protocol), the shipping team runs a server, and any agent that speaks MCP can use its tools.

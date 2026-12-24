@@ -1,5 +1,7 @@
 # Lesson 4: Give your AI agent a memory that lasts
 
+**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+
 Part of the free course **AI Agents From Scratch in Python** on the Build With AI channel.
 
 Ravi's order agent forgot what Priya told it in the morning. Every run started from nothing, because the messages list only lives while the program runs. This lesson adds long-term memory with a JSON file.
