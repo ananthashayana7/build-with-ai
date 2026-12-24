@@ -1,6 +1,6 @@
 # RAG lesson 3: Chunking done right
 
-**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+**[Watch the video](https://youtu.be/IxvPwftROvs)** · [All lessons and code](../README.md)
 
 Part of the free course **RAG From Scratch in Python** on the Build With AI channel.
 

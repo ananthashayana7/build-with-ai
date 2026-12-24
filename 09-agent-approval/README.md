@@ -1,6 +1,6 @@
 # Lesson 6: Make your AI agent ask before it acts (human in the loop)
 
-**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+**[Watch the video](https://youtu.be/cSUw9HX_z_s)** · [All lessons and code](../README.md)
 
 Part of the free course **AI Agents From Scratch in Python** on the Build With AI channel.
 

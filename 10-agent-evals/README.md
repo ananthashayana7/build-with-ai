@@ -1,6 +1,6 @@
 # Lesson 7: How good is your AI agent? Test it with evals
 
-**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+**[Watch the video](https://youtu.be/odqerO62X48)** · [All lessons and code](../README.md)
 
 Part of the free course **AI Agents From Scratch in Python** on the Build With AI channel.
 

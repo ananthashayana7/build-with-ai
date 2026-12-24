@@ -1,6 +1,6 @@
 # Lesson 8: Build the complete AI agent (the course finale)
 
-**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+**[Watch the video](https://youtu.be/RHjHjzWzXFQ)** · [All lessons and code](../README.md)
 
 Part of the free course **AI Agents From Scratch in Python** on the Build With AI channel.
 

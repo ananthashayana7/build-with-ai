@@ -4,7 +4,7 @@
 
 A tiny retrieval augmented generation (RAG) chatbot. Give it a PDF, ask questions, and it answers only from that PDF and lists the pages it used. No LangChain and no vector database: just pypdf, scikit-learn (TF-IDF search) and the Claude API.
 
-This is the code from the video "RAG Tutorial: Chat With Your PDFs in Python (From Scratch, No LangChain)", lesson 1 of the free course RAG From Scratch in Python.
+This is the code from the video "RAG Project in Python: Chat With Your PDF From Scratch (No LangChain)", lesson 1 of the free course RAG From Scratch in Python.
 
 ## How it works
 

@@ -1,6 +1,6 @@
 # Lesson 5: Use another team's tools with MCP
 
-**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+**[Watch the video](https://youtu.be/7byZtNqo_wU)** · [All lessons and code](../README.md)
 
 Part of the free course **AI Agents From Scratch in Python** on the Build With AI channel.
 

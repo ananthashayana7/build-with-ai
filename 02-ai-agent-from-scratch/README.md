@@ -1,6 +1,6 @@
 # An AI agent from scratch: a model in a loop that can use tools
 
-**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+**[Watch the video](https://youtu.be/AfJwoN-Arlg)** · [All lessons and code](../README.md)
 
 No framework. One file, 66 lines of real code: three tools (today's date, days between two dates, a safe calculator), their descriptions for the model, and the agent loop.
 

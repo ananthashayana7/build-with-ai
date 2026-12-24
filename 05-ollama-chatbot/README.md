@@ -1,6 +1,6 @@
 # An offline chatbot in Python with Ollama
 
-**[Watch the lessons on YouTube](https://www.youtube.com/channel/UCVtpwU5DHKvE2DaOlfm414Q)** · [All lessons and code](../README.md)
+**[Watch the video](https://youtu.be/ya5jUU-E5lM)** · [All lessons and code](../README.md)
 
 A chatbot on your own computer in about 50 lines. It remembers the chat, prints answers as they're written, and has a personality you can change. No API key, and it works offline after the download.
 
