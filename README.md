@@ -8,7 +8,7 @@ Free, runnable code for the YouTube channel Build With AI: AI agents, RAG, memor
 | --- | --- | --- |
 | [01-rag-chat-with-pdf](01-rag-chat-with-pdf) | [RAG Project in Python: Chat With Your PDF From Scratch](https://youtu.be/JJf1y1jjTdw) | RAG From Scratch, lesson 1 |
 | [02-ai-agent-from-scratch](02-ai-agent-from-scratch) | [How to Build an AI Agent in Python From Scratch](https://youtu.be/AfJwoN-Arlg) | AI Agents From Scratch, lesson 1 |
-| [03-local-rag-ollama](03-local-rag-ollama) | RAG in Python With Ollama (video out 25 December) | RAG From Scratch, lesson 2 |
+| [03-local-rag-ollama](03-local-rag-ollama) | [RAG in Python With Ollama](https://youtu.be/SOuxJqt2OjU) | RAG From Scratch, lesson 2 |
 | [04-local-ai-agent-ollama](04-local-ai-agent-ollama) | [Build a Local AI Agent in Python With Ollama](https://youtu.be/2x4BbN6DwMQ) | AI Agents From Scratch, lesson 2 |
 | [05-ollama-chatbot](05-ollama-chatbot) | [Build an Ollama Chatbot in Python](https://youtu.be/ya5jUU-E5lM) | Special |
 | [06-agent-stuck-in-a-loop](06-agent-stuck-in-a-loop) | [Why AI Agents Get Stuck in Loops (and 3 Guards That Fix It)](https://youtu.be/6-aTGmMwGJM) | AI Agents From Scratch, lesson 3 |
